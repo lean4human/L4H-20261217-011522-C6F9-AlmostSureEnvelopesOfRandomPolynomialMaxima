@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011522-C6F9-AlmostSureEnvelopesOfRandomPolynomialMaxima",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2706b825e3fee0d278f7e14d94f5870fffba74457b0d44084b622bef789eea6f",
+      "source": {
+        "revision": "e9f8020598041aaad8715b0e33f3705e18500e37",
+        "path": "README.md",
+        "sha256": "1eb3627ef219b592250ed4b31225629dad21889b886c605176ae845c7bc15cc4",
+        "authors": [
+          "Raphaël Salem",
+          "Antoni Zygmund"
+        ],
+        "locator": "Salem and Zygmund, Chapter VI, section 1, printed page 299, the order-of-magnitude question and Theorem (6.1.1), through the lower-bound question after (6.1.7) on page 301. Erdős, section V, item 3, printed page 253, the sentence after (V.3.5).",
+        "prior_credit": "Salem and Zygmund proved the upper envelope. Letwin and Sawhney determined the inverse small-ball normalization and the leading logarithmic scale. Sigurd Høystad proved the exact positive lower-limit constant in the elementary normalization together with the upper envelope."
+      },
+      "reading": {
+        "en": {
+          "statement": "For positive integers $n$, let\n\n$$\nM_n(t)=\\max_{x\\in[-1,1]}\\left|\\sum_{k=1}^{n}(-1)^{\\varepsilon_k(t)}x^k\\right|.\n$$\n\nFor $n\\ge3$, define the two scales.\n\n$$\nU_n=\\sqrt{2n\\log\\log n},\\qquad\nL_n=\\sqrt n\\,\\exp\\!\\left[-\\left(\\frac{3\\pi^2}{4}\\right)^{1/3}\n  (\\log\\log n)^{1/3}\\right].\n$$\n\nDoes there exist a real constant $K>0$, independent of $t$, such that for Lebesgue-almost every $t\\in(0,1)$ both limits hold?\n\n$$\n\\limsup_{n\\to\\infty}\\frac{M_n(t)}{U_n}=1,\\qquad\n\\liminf_{n\\to\\infty}\\frac{M_n(t)}{L_n}=K.\n$$\n\nFor each $\\eta>0$, the first equality gives an eventual upper bound with factor $1+\\eta$ and infinitely many $n$ exceeding the bound with factor $1-\\eta$. The second gives an eventual lower bound with factor $K-\\eta$ and infinitely many $n$ below the bound with factor $K+\\eta$.",
+          "title": "Erdős Problem 524 on the almost-sure upper and lower envelopes of random polynomial maxima",
+          "value": "A single statement fixes both scales for the same random sign sequence and puts the deterministic lower-limit constant outside the almost-everywhere quantifier."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，定义\n\n$$\nM_n(t)=\\max_{x\\in[-1,1]}\\left|\\sum_{k=1}^{n}(-1)^{\\varepsilon_k(t)}x^k\\right|.\n$$\n\n当 $n\\ge3$ 时，定义两个尺度。\n\n$$\nU_n=\\sqrt{2n\\log\\log n},\\qquad\nL_n=\\sqrt n\\,\\exp\\!\\left[-\\left(\\frac{3\\pi^2}{4}\\right)^{1/3}\n  (\\log\\log n)^{1/3}\\right].\n$$\n\n是否存在与 $t$ 无关的实常数 $K>0$，使得对勒贝格测度下几乎所有的 $t\\in(0,1)$，以下两个等式同时成立？\n\n$$\n\\limsup_{n\\to\\infty}\\frac{M_n(t)}{U_n}=1,\\qquad\n\\liminf_{n\\to\\infty}\\frac{M_n(t)}{L_n}=K.\n$$\n\n对每个 $\\eta>0$，第一个等式给出系数为 $1+\\eta$ 的最终上界，并且有无穷多个 $n$ 超过系数为 $1-\\eta$ 的界。第二个等式给出系数为 $K-\\eta$ 的最终下界，并且有无穷多个 $n$ 低于系数为 $K+\\eta$ 的界。",
+          "title": "Erdős 第 524 题中随机多项式最大模的几乎必然上下包络",
+          "value": "在同一随机符号列上固定上下包络的尺度，并把确定性的下极限常数放在几乎处处量词之外。"
+        }
+      }
+    }
+  }
 }
